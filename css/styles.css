@@ -508,6 +508,58 @@ img { max-width: 100%; display: block; }
   color: var(--text-dim);
 }
 
+/* ============ Blog ============ */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.blog-status {
+  grid-column: 1 / -1;
+  color: var(--text-dim);
+  font-size: 14.5px;
+}
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.blog-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+.blog-date {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--text-faint);
+  margin-bottom: 10px;
+}
+.blog-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+.blog-excerpt {
+  color: var(--text-dim);
+  font-size: 14.5px;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 16px;
+}
+.blog-read-more {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
 /* ============ Contact ============ */
 .contact-section { text-align: center; }
 .contact-section .section-label,
@@ -593,7 +645,7 @@ img { max-width: 100%; display: block; }
 /* ============ Responsive ============ */
 @media (max-width: 900px) {
   .about-grid { grid-template-columns: 1fr; }
-  .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid { grid-template-columns: repeat(2, 1fr); }
+  .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid, .blog-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -613,7 +665,7 @@ img { max-width: 100%; display: block; }
     gap: 18px;
   }
   .btn-ghost { display: none; }
-  .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid, .about-facts, .contact-grid {
+  .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid, .blog-grid, .about-facts, .contact-grid {
     grid-template-columns: 1fr;
   }
   .section { padding: 80px 20px; }
