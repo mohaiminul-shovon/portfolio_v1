@@ -57,6 +57,7 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 16px;
+  text-align: center;
 }
 
 .section-title {
@@ -64,6 +65,7 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
   letter-spacing: -0.02em;
   margin-bottom: 16px;
+  text-align: center;
 }
 
 .section-intro {
@@ -71,6 +73,9 @@ img { max-width: 100%; display: block; }
   font-size: 17px;
   max-width: 640px;
   margin-bottom: 56px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
 }
 
 /* ============ Buttons ============ */
@@ -561,10 +566,6 @@ img { max-width: 100%; display: block; }
 }
 
 /* ============ Contact ============ */
-.contact-section { text-align: center; }
-.contact-section .section-label,
-.contact-section .section-intro { margin-left: auto; margin-right: auto; }
-.contact-section .section-title { max-width: 640px; margin-left: auto; margin-right: auto; }
 
 .contact-grid {
   display: grid;
@@ -647,9 +648,6 @@ img { max-width: 100%; display: block; }
   .about-grid { grid-template-columns: 1fr; }
   .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid, .blog-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (max-width: 720px) {
   .nav-links { display: none; }
   .nav-toggle { display: flex; }
   .nav-links.open {
@@ -665,6 +663,9 @@ img { max-width: 100%; display: block; }
     gap: 18px;
   }
   .btn-ghost { display: none; }
+}
+
+@media (max-width: 720px) {
   .skills-grid, .projects-grid, .stats-grid, .services-grid, .edu-grid, .blog-grid, .about-facts, .contact-grid {
     grid-template-columns: 1fr;
   }
